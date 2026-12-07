@@ -16,7 +16,7 @@ The portfolio explains the context, my responsibilities and the result of each e
 
 ## In this portfolio
 
-Nine case studies, a campaign writing example, areas of responsibility and a dated career history. Portfolio and CV PDFs are available from the website. Part time and contract work are labelled in the experience section.
+Four featured case studies, five additional cases, campaign and product writing samples, areas of responsibility and a dated career history. Dedicated pages cover the MoneyGram, Choice Bank and Helicode cases. Portfolio and CV PDFs are available from the website. Part time and contract work are labelled in the experience section.
 
 ## Website
 
@@ -28,8 +28,9 @@ Built with HTML, CSS and JavaScript and published through GitHub Pages. The site
 [LinkedIn](https://www.linkedin.com/in/simbamichael/)
 
 
-[Book a 30 minute call](https://calendly.com/michaelsimbamelvin/30min)
+[Book a 30 minute call](https://calendly.com/simbamichael/30min)
 
 ## Portfolio preview
 
 <img width="1200" height="630" alt="Michael Simba, institutional partnerships, growth and communications" src="https://github.com/user-attachments/assets/936e6c44-f39a-45e1-b713-f87b8fcd632a" />
+
